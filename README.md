@@ -22,11 +22,11 @@ Real renders of the live site, captured 11 Dec 2026 in headless Chromium
 on this VM. The live site returned HTTP 200, all 14 fleet photos loaded,
 and the page showed no console errors.
 
-![Home page, desktop 1280px](../screenshots/msa-veloce-aict/homepage-1280.png)
+![Home page, desktop 1280px](screenshots/msa-veloce-aict/homepage-1280.png)
 
-![Home page, phone 390px](../screenshots/msa-veloce-aict/homepage-390.png)
+![Home page, phone 390px](screenshots/msa-veloce-aict/homepage-390.png)
 
-![Fleet grid, desktop 1280px](../screenshots/msa-veloce-aict/fleet-1280.png)
+![Fleet grid, desktop 1280px](screenshots/msa-veloce-aict/fleet-1280.png)
 
 The fleet photos themselves are real files in this repo, under
 `public/assets/` - for example `public/assets/koenigsegg.jpg`,
